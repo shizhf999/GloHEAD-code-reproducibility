@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the accompanying Data Descriptor and/or the dataset DOI (when available)."
+authors:
+  - family-names: "Li"
+    given-names: "Yong"
+  - family-names: "Shi"
+    given-names: "Zhongfeng"
+title: "GloHEAD: Global Health and Environmental Associated Database (1990–2023)"
+version: 1.0.0
+date-released: 2026-01-15
+preferred-citation:
+  type: dataset
+  authors:
+  - family-names: "Li"
+    given-names: "Yong"
+  - family-names: "Shi"
+    given-names: "Zhongfeng"
+  title: "GloHEAD: Global Health and Environmental Associated Database (1990–2023)"
+  year: 2026
+  notes: "Dataset DOI will be added after archival deposit (e.g., Zenodo/Figshare/Mendeley Data)."
