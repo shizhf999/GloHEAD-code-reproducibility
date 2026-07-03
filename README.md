@@ -1,5 +1,7 @@
 # GloHEAD code and reproducibility archive
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21183797.svg)](https://doi.org/10.5281/zenodo.21183797)
+
 Generated: 2026-07-04
 
 This journal-neutral archive provides public code and reproducibility materials for analyses using the GloHEAD harmonization framework.
@@ -16,7 +18,12 @@ This archive intentionally does **not** include manuscript drafts, cover letters
 
 ## Versioning and DOI
 
-Recommended public release workflow:
+Archived release:
+
+- DOI: https://doi.org/10.5281/zenodo.21183797
+- GitHub release: https://github.com/shizhf999/GloHEAD-code-reproducibility/releases/tag/v1.0.2
+
+Recommended public release workflow for future versions:
 
 1. Upload the extracted archive contents to a public GitHub repository.
 2. Create a GitHub release for the submitted version.
